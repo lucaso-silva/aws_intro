@@ -15,12 +15,12 @@ The world's most comprehensive and widely adopted cloud platform, **offering ove
 ## Core Concepts and Services
 ### AWS Global Infrastructure 
 
-The foundational infrastructure of AWS provides the platform's incredible **scale, resilience and reliability**
+The foundational infrastructure of AWS provides the platform's incredible **scale, resilience, and reliability**
 
-Widespread network of data center divided into ***Regions*** and ***Availability Zones***.
+Widespread network of data centers divided into ***Regions*** and ***Availability Zones***.
 
 **Regions:** 
-- A large, separated geographic area. Each region is completely isolated from others.
+- A large, separated geographic area. Each region is completely isolated from the others.
 - The highest level of **geographic separation** and **disaster recovery**.
 - Every Region consists of **at least 3 Availability Zones**
 - You choose a Region based on **latency, legal/compliance requirements, and cost**.
@@ -31,7 +31,7 @@ Widespread network of data center divided into ***Regions*** and ***Availability
 - Enables **High Availability** and **Fault Tolerance**, by deploying applications across multiple AZs
 
 ### Services
-Among the various services provided by AWS **EC2, EBS, S3 and Lambda** appears as building blocks of almost every application built on AWS.
+Among the various services provided by AWS **EC2, EBS, S3 and Lambda** appear as building blocks of almost every application built on AWS.
 
 **EC2: E**lastic **C**ompute **C**loud 
 - The Virtual Server (CPU, RAM).
@@ -47,13 +47,13 @@ Among the various services provided by AWS **EC2, EBS, S3 and Lambda** appears a
 
 **S3: S**imple **S**torage **S**ervice
 - The unlimited Storage Locker
-- Provides **Object Storaga** built to store and retrieve any amount of data from anywhere over the internet
+- Provides **Object Storage** built to store and retrieve any amount of data from anywhere over the internet
 
 **EBS** is for a single server. **S3** is for **shared, concurrent** access from thousands of resources. Virtually unlimited, network-based scalability.
 
 **Lambda:** AWS Lambda
 - The **Serverless** Code Runner
-- **Serverless compute service** that lets the user to run code in response to events
+- **Serverless compute service** that lets the user run code in response to events
 - Payment based on the execution time
 
 ## Real-World Scenarios Diagrams
@@ -82,15 +82,15 @@ AMI is a template that contains the OS, application server, and applications nee
 - Created from a running or stopped instance 
 - Public (shared by AWS/others) or Private 
 
-To launch an EC2 instance initially choose the AMI. The AMI provides the information need to launch an instance, such as volume, and permissions. There are different types of AMIs, such as AWS Linux, Ubuntu, Windows and others. Choose it based on the application and system requirements. 
+To launch an EC2 instance, initially choose the AMI. The AMI provides the information needed to launch an instance, such as volume and permissions. There are different types of AMIs, such as AWS Linux, Ubuntu, Windows, and others. Choose it based on the application and system requirements. 
 
-**Instance Type**: Defines the hardware resources (CPU, RAM, Network), choose it based on application's workload and budget, e.g. t2.micro (burstable, low-cost), m5.large (fixed performance, balanced resources)
+**Instance Type**: Defines the hardware resources (CPU, RAM, Network), choose it based on the application's workload and budget, e.g., t2.micro (burstable, low-cost), m5.large (fixed performance, balanced resources)
 
 **Security Essential** 
-- **Public/Private Key Pair**. The private key is held by the user and required to securely connect to instance, via SSH for Linux or to decrypt the Administrator password for Windows.
-<br>
-<br>
+- **Public/Private Key Pair**. The private key is held by the user and required to securely connect to the instance, via SSH for Linux or to decrypt the Administrator password for Windows.
+
 ---
+
 ### Acknowledges
 - [DIO](https://www.dio.me/en)
 - The instructor Alexsandro Lechner
